@@ -1,0 +1,94 @@
+body{
+    /*Tira as bordas padrões*/
+    margin: 0;
+}
+/*Estilo do cabeçalho*/
+header{
+    background-color: black;
+    color: azure;
+    /*Coloca os textos na mesma linha*/
+    display: flex;
+    justify-content: space-around;
+    padding: 1em;
+    flex-wrap: wrap;
+}
+.logo{
+    font-size: 2.0em;
+    font-weight: bold;
+    color: rgb(25, 28, 79);
+}
+ /* só os links dentro da tag nav*/
+nav a {
+    color: rgb(255, 255, 255);
+    /*tira o sublinhado*/
+    text-decoration: none;
+    margin-left: 40px;
+}
+.banner {
+    background: url('https://i.pinimg.com/736x/0e/32/18/0e32185ecb19157c66057e1eec3d89e2.jpg') center/cover;
+    height: 400px;
+}
+.section-title {
+    font-size: 1.8em;
+    padding: 20px;
+    .libertinus-sans-regular {
+        font-family: "Libertinus Sans", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+      }
+      
+      .libertinus-sans-bold {
+        font-family: "Libertinus Sans", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      }
+      
+      .libertinus-sans-regular-italic {
+        font-family: "Libertinus Sans", sans-serif;
+        font-weight: 400;
+        font-style: italic;
+      }
+      
+}
+.movie-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px 40px;
+}
+.movie-card {
+    background-color: rgb(222, 225, 252);
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.movie-card img {
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    font-size: 1.1em;
+    margin: 10px 0 10px 0;
+}
+
+.rating {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgb(75, 79, 145);
+    padding: 5px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+.movie-card span {
+    display: block;
+    font-size: 1em;
+    color: rgb(0, 0, 0);
+    margin-bottom: 10px;
+}
+
